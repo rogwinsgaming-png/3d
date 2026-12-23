@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="96" fill="#0f172a"/>
+  <!-- 4 X-Frame Carbon Arms -->
+  <g stroke="#e2e8f0" stroke-width="26" stroke-linecap="round">
+    <line x1="126" y1="126" x2="386" y2="386"/>
+    <line x1="386" y1="126" x2="126" y2="386"/>
+  </g>
+  <!-- Center Carbon Plate -->
+  <rect x="192" y="182" width="128" height="148" rx="22" fill="#1e293b" stroke="#f8fafc" stroke-width="14"/>
+  <!-- Inner X-cutout cross -->
+  <g stroke="#9f1239" stroke-width="10" stroke-linecap="round">
+    <line x1="224" y1="224" x2="288" y2="288"/>
+    <line x1="288" y1="224" x2="224" y2="288"/>
+  </g>
+  <!-- 4 Crimson Motor Hubs -->
+  <g fill="#9f1239" stroke="#f8fafc" stroke-width="10">
+    <circle cx="122" cy="122" r="38"/>
+    <circle cx="390" cy="122" r="38"/>
+    <circle cx="122" cy="390" r="38"/>
+    <circle cx="390" cy="390" r="38"/>
+  </g>
+  <!-- Motor Shaft Centers -->
+  <g fill="#0f172a">
+    <circle cx="122" cy="122" r="14"/>
+    <circle cx="390" cy="122" r="14"/>
+    <circle cx="122" cy="390" r="14"/>
+    <circle cx="390" cy="390" r="14"/>
+  </g>
+</svg>

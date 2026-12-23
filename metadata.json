@@ -1,0 +1,6 @@
+{
+  "name": "CP2-350 Studio",
+  "description": "Interactive 3D CAD viewer and complete Blender Python (bpy/bmesh) script generator for the Custom Carbon Fiber DJI Phantom 2 Frame (350 mm wheelbase).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
