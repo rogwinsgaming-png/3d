@@ -1,10 +1,12 @@
 import { useMemo, useState } from 'react';
-import { Download } from 'lucide-react';
+import { Download, FileCode2 } from 'lucide-react';
 import { generateBlenderPythonScript } from './cad/blenderScript';
 import { CadViewport } from './components/CadViewport';
 import { DrawingsView } from './components/DrawingsView';
 import { PWAInstallButton } from './components/PWAInstallButton';
 import { ScriptView } from './components/ScriptView';
+
+const IS_STANDALONE = typeof __CP2_STANDALONE__ !== 'undefined' && __CP2_STANDALONE__;
 
 type TabId = 'preview' | 'script' | 'drawings';
 
@@ -69,13 +71,26 @@ export default function App() {
 
           <div className="flex items-center gap-2 shrink-0">
             <PWAInstallButton />
+            {!IS_STANDALONE && (
+              <a
+                href={`${import.meta.env.BASE_URL}CP2-350-Studio.html`}
+                download="index.html"
+                title="Unduh versi 1 file HTML siap buka langsung di Chrome / GitHub Pages"
+                className="flex items-center gap-1.5 border border-slate-300 bg-white px-2.5 py-2 text-xs font-medium text-slate-800 transition-colors hover:bg-slate-50 whitespace-nowrap shrink-0 sm:px-3"
+              >
+                <FileCode2 className="h-3.5 w-3.5 shrink-0" />
+                <span className="hidden sm:inline">Unduh HTML</span>
+                <span className="sm:hidden">HTML</span>
+              </a>
+            )}
             <button
               type="button"
               onClick={handleDownloadPy}
               className="flex items-center gap-1.5 bg-[#9f1239] px-3 py-2 text-xs font-medium text-white transition-colors hover:bg-[#881337] whitespace-nowrap shrink-0 sm:px-4"
             >
               <Download className="h-3.5 w-3.5 shrink-0" />
-              <span>Unduh .py</span>
+              <span className="hidden sm:inline">Unduh .py</span>
+              <span className="sm:hidden">.py</span>
             </button>
           </div>
         </div>

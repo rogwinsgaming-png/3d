@@ -2,13 +2,15 @@ import { useState } from 'react';
 import { Maximize2, X } from 'lucide-react';
 import { TECHNICAL_SPECS } from '../cad/frameSpec';
 
+const BASE = import.meta.env.BASE_URL;
+
 const SHEETS = [
   {
     id: 'sheet1',
     code: 'CP2-CNC-01',
     title: 'Lembar 1: Pola Potong CNC Frame',
     scale: 'Skala 1:1 / mm',
-    src: '/assets/aistudio/Gemini_Generated_Image_59ded01889683b08_80558e02.jpeg',
+    src: `${BASE}assets/aistudio/Gemini_Generated_Image_59ded01889683b08_80558e02.jpeg`,
     alt: 'Gambar kerja teknis Lembar 1 CP2-CNC-01 pola potong CNC frame karbon DJI Phantom 2',
     summary: 'Pelat atas 115×135×1.5 mm, pelat bawah 115×135×2.0 mm, 4 lengan 185×20×4.0 mm, dan pelat damper gimbal 45×60×1.5 mm.',
   },
@@ -17,7 +19,7 @@ const SHEETS = [
     code: 'CP2-350-02',
     title: 'Lembar 2: Detail Perakitan & Skid',
     scale: 'Skala 1:2 / mm',
-    src: '/assets/aistudio/Gemini_Generated_Image_59ded01889683b08__1__7f6d3c13.jpeg',
+    src: `${BASE}assets/aistudio/Gemini_Generated_Image_59ded01889683b08__1__7f6d3c13.jpeg`,
     alt: 'Gambar kerja teknis Lembar 2 CP2-350-02 detail perakitan, standoff, slot baterai, dan landing skid',
     summary: 'Wheelbase diagonal 350 mm, tinggi skid 175 mm, bentang kaki 240 mm, standoff 35 mm, baterai 45×78×128 mm, dan tiang kompas.',
   },
